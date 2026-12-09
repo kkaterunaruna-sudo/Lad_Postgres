@@ -58,6 +58,8 @@ order by posts_count desc
 limit 1;
 
 
+create  database blog_v2;
+
 
 
 
